@@ -3,7 +3,7 @@
   // ====== CONFIG ======
   // Coloque o número do WhatsApp (só dígitos, com DDI 55 + DDD). Ex.: "5511999999999".
   // Enquanto estiver vazio, os botões abrem o Direct do Instagram.
-  const WHATSAPP = "";
+  const WHATSAPP = "5511934246002";
   const MSG = "Olá, Patrick! Vim pelo site e quero saber mais sobre a consultoria.";
   const INSTAGRAM_DM = "https://ig.me/m/oseupersonalbr";
 
